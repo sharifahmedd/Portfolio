@@ -78,10 +78,12 @@ section{padding:3.5rem 0;border-top:1px solid var(--border)}
 .repo-list p{margin:0;color:var(--muted);font-size:.95rem}
 .lang{font-size:.85rem;color:var(--accent);text-align:right}
 .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin-top:1.5rem}
-.contact-grid a{display:block;padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--border);border-radius:1rem;transition:border-color .2s}
-.contact-grid a:hover{border-color:var(--accent)}
+.contact-grid>a,.contact-grid>div{display:block;padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--border);border-radius:1rem;transition:border-color .2s}
+.contact-grid>a:hover,.contact-grid>div:hover{border-color:var(--accent)}
 .contact-grid small{display:block;color:var(--muted);font-size:.85rem}
-.contact-grid span{color:var(--accent);font-weight:500;word-break:break-all}
+.contact-grid span,.contact-grid>div a{color:var(--accent);font-weight:500;word-break:break-all}
+.contact-grid>div a{display:block}
+.contact-grid>div a:hover{text-decoration:underline}
 footer{padding:2rem 0 3rem;color:var(--muted);text-align:center;border-top:1px solid var(--border)}
 footer p{margin:0}
 @media (max-width:860px){
@@ -126,7 +128,7 @@ html{scroll-padding-top:120px}
 <section class="hero" id="home">
 <div class="container hero-grid">
 <div>
-<span class="eyebrow"> CS Student • Competitive Programmer • Flutter &amp; Dart Developer • AI/ML</span>
+<span class="eyebrow">CS Student • Competitive Programmer • Flutter &amp; Dart Developer • AI/ML</span>
 <h1>Building useful software with code, logic, and curiosity.</h1>
 <p class="lead">I’m Sharif Ahmed, a B.Sc. student in Computer Science &amp; Engineering from Bangladesh who enjoys solving problems, exploring AI/ML, and building modern Flutter, Dart, and web experiences.</p>
 <div class="buttons">
@@ -224,7 +226,11 @@ html{scroll-padding-top:120px}
 <h2 class="section-title">Contact</h2>
 <p class="muted" style="margin:0;max-width:60ch">I’m open to collaboration, learning opportunities, and conversations about software development. Based in Bangladesh.</p>
 <div class="contact-grid">
-<a href="mailto:mail.sharif.dev@gmail.com"><small>Email</small><span>mail.sharif.dev@gmail.com</span></a>
+<div>
+<small>Email</small>
+<a href="mailto:mail.sharif.dev@gmail.com">mail.sharif.dev@gmail.com</a>
+<a href="mailto:dmsharifahmed@gmail.com">dmsharifahmed@gmail.com</a>
+</div>
 <a href="https://github.com/sharifahmedd" target="_blank" rel="noreferrer"><small>GitHub</small><span>github.com/sharifahmedd</span></a>
 <a href="https://www.linkedin.com/in/sharifahmedd/" target="_blank" rel="noreferrer"><small>LinkedIn</small><span>linkedin.com/in/sharifahmedd</span></a>
 </div>
